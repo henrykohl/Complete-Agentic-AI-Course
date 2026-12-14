@@ -102,3 +102,21 @@
 ## 5. Building End-to-End Single AI Agent System using LangChain 
 
 * [Lecture Video](https://www.youtube.com/watch?v=i8zFcHHGXxI)
+
+* Lecture Note：詳見 [Search-Weather-AI-Agent-using-LangChain](https://github.com/henrykohl/Search-Weather-AI-Agent-using-LangChain)
+
+* (53:52) Agent & Agent Executor(handles these three steps)
+  1. Thought
+  2. Action
+  3. Observation
+
+  <img src="Images/AgentAgentExt.jpg" width=80%>
+
+  
+
+## 6. End-to-End Multi-Agent AI System with LangChain 
+
+* (2:18) Single Agent
+
+  <img src="Images/Agentframe.jpg" width=80%>
+  

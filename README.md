@@ -119,4 +119,13 @@
 * (2:18) Single Agent
 
   <img src="Images/Agentframe.jpg" width=80%>
+
+* (5:00) Multi-Agent System Using LangChain
+  - `LangChain-Multi-Agent-Research-System/demo.excalidraw`
+
+* (10:55) System Architecture Diagram
+  - `LangChain-Multi-Agent-Research-System/demo.excalidraw`
+
+* (24:35) Development part
+  
   
